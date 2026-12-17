@@ -4,7 +4,7 @@
 **Effective Date:** December 17, 2026  
 **App Name:** REM Sleep Calculator  
 **Package / Bundle ID:** app.rea.sleep  
-**Developer:** [John Dvozenja]  
+**Developer:** John Dvozenja
 **Contact:** DvoAnesthesia@gmail.com
 
 ## 1. Overview
